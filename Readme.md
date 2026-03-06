@@ -28,9 +28,8 @@ A high-precision, location-aware web application designed for the month of Ramad
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/your-username/iftar-sahoor-tracker.git](https://github.com/your-username/iftar-sahoor-tracker.git)
-   cd iftar-sahoor-tracker
-
+  git clone https://github.com/syedmubashir16/Ramzan_app
+cd Ramzan_app
 
 
 Install dependencies:
