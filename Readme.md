@@ -28,8 +28,8 @@ A high-precision, location-aware web application designed for the month of Ramad
 
 1. **Clone the repository:**
    ```bash
-  git clone https://github.com/syedmubashir16/Ramzan_app
-cd Ramzan_app
+   git clone [(https://github.com/syedmubashir16/Ramzan_app)git]
+   cd Ramzan_app
 
 
 Install dependencies:
